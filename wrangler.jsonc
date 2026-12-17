@@ -3,6 +3,8 @@
   "main": "worker.js",
   "compatibility_date": "2026-11-01",
   "kv_namespaces": [{ "binding": "PHOTOS", "id": "2e22c0b5484c4523a7372ac01d2f0995" }],
-  // saved-search alerts: one saved search is checked every 15 minutes
+  // accounts, alerts, the grail list and the Discover pool. No id: Cloudflare creates the database on the first deploy.
+  "d1_databases": [{ "binding": "DB", "database_name": "stealed" }],
+  // every 15 minutes: grail items each time, alerts hourly, Discover every few hours, the daily digest
   "triggers": { "crons": ["*/15 * * * *"] }
 }
