@@ -962,7 +962,7 @@ async function viaGoogle(term, env, o) {
   return { listings, next: null };
 }
 // Everything Google shows for the search: product pages on any shop (prices are read from the page afterwards)
-const NOT_SHOPS = /(^|\.)(wear\.jp|wear|snap|lookbook|wikipedia|youtube|instagram|facebook|pinterest|tiktok|reddit|x|twitter|threads|linkedin|vogue|gq|hypebeast|highsnobiety|whowhatwear|refinery29|elle|harpersbazaar|medium|substack|tumblr|quora|google|apple|spotify|imdb|news|theguardian|smh|abc)\./i;
+const NOT_SHOPS = /(^|\.)(wear\.jp|wear|snap|lookbook|wikipedia|youtube|instagram|facebook|pinterest|tiktok|reddit|x|twitter|threads|linkedin|vogue|gq|hypebeast|highsnobiety|whowhatwear|refinery29|elle|harpersbazaar|medium|substack|tumblr|quora|google|apple|spotify|imdb|news|theguardian|smh|abc|finance\.yahoo|globenewswire|prnewswire|businesswire|gearpatrol|gearjunkie|complex|sneakernews|nicekicks|hungermag|footwearnews|wwd|esquire|forbes|nytimes|wsj|bloomberg|cnn|bbc|vice|dazeddigital|thecut|businessinsider|insider)\./i; // news and magazines write about pieces; they don't sell them
 const NOT_ITEMS = /\/(collections?|categor(y|ies)|c|brands?|designers?|search|blog|blogs|journal|stories|news|about|pages|tags?|stockists?)(\/|$)|[?&](q|query|search)=/i;
 // Every page Google has indexed for the search on one shop (e.g. "site:constant-practice.com kiko stussy"):
 // reaches shops whose own search can't be read, like Shopify shops with a custom front end
